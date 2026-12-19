@@ -1,5 +1,5 @@
 // Offline cache for the coloring app. Bump VERSION whenever any file changes.
-const VERSION = 'kraski-v6';
+const VERSION = 'kraski-v7';
 const FILES = [
   './', './index.html', './manifest.webmanifest', './fonts/fonts.css',
   './icon-180.png', './icon-192.png', './icon-512.png',
